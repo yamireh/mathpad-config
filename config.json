@@ -1,6 +1,7 @@
 {
     "ios": {
       "minVersion": "1.0.0",
-      "appStoreId": "0000000000"
+      "appStoreId": "0000000000",
+      "maxHistorySessionsPerChild": 50
     }
   }
